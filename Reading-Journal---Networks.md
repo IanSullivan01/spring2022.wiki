@@ -7,5 +7,5 @@ Networks are, put in simple terms, the idea of multiple computers connected to o
 <br>These different pieces of technology play off of one another to create interconnected networks in which computers can communicate with one another.
 <br><br>What should also be talked about is that different hardware can differ the time it takes for information to get from one computer to the next.
 <br>One of the main concerns with networking is to not bottleneck information. This is when too many computers are trying to send information through one place. This can show latency as the time it takes for information to reach its destination may take longer if other information from other computers are blocking it. 
-
+<br>Overall, networking is a very valuable thing to learn not just for me in my major but for everyone so they are able to understand how the internet works and how their computers connect to other computers wirelessly.
 
