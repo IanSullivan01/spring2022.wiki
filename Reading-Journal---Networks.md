@@ -5,5 +5,7 @@ Networks are, put in simple terms, the idea of multiple computers connected to o
 <br>If I am able to find something interesting through how someplace's network is built, it may give hints towards suspicious activity.
 <br>There are many different pieces that make up a network that include routers, switches, and computers themselves. 
 <br>These different pieces of technology play off of one another to create interconnected networks in which computers can communicate with one another.
+<br><br>What should also be talked about is that different hardware can differ the time it takes for information to get from one computer to the next.
+<br>One of the main concerns with networking is to not bottleneck information. This is when too many computers are trying to send information through one place. This can show latency as the time it takes for information to reach its destination may take longer if other information from other computers are blocking it. 
 
 
